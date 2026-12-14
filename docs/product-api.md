@@ -25,21 +25,14 @@ Currently we documents the detail of API that we provide for you in Postman Coll
 [Postman Collections Klikpajak API](https://documenter.getpostman.com/view/17365057/U16hrR5d){: .btn }
 </span>
 
-## Qontak OmniChannel
+## Qontak API
 
 {: .fw-300 }
 
 <span class="fs-3">
-[Qontak Omni Channel API Docs](https://docs.qontak.com/docs/omnichannel-hub/fe286fab4f3cf-qontak-open-api-v1-0-3){: .btn }
+[Qontak API Docs](https://docs.qontak.com/docs/omnichannel-hub/183d86fcd6f8e-introduction){: .btn }
 </span>
 
-## Qontak CRM
-
-{: .fw-300 }
-
-<span class="fs-3">
-[Postman Collections Qontak CRM API MAG](https://documenter.getpostman.com/view/22728681/2sAXxV6A5V){: .btn }
-</span>
 
 ## Jurnal API
 
