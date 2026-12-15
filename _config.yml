@@ -27,9 +27,7 @@ twitter_username: mekaricom
 github_username:  mekari-engineering
 
 # Build settings
-remote_theme: just-the-docs/just-the-docs@v0.3.3
-plugins:
-  - jekyll-remote-theme
+theme: just-the-docs
 
 # Disable aux links
 aux_links: false
